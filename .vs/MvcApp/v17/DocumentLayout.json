@@ -3,7 +3,19 @@
   "WorkspaceRootPath": "C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-47A1-9B2C-1234567890AB}|MvcApp\\MvcApp.csproj|c:\\users\\neo\\documents\\testes\\mvc-app\\mvcapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-47A1-9B2C-1234567890AB}|MvcApp\\MvcApp.csproj|c:\\users\\neo\\documents\\testes\\mvc-app\\mvcapp\\global.asax||{4D30FDB3-AB3E-4810-B6F2-64627BCCA384}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-47A1-9B2C-1234567890AB}|MvcApp\\MvcApp.csproj|solutionrelative:mvcapp\\global.asax||{4D30FDB3-AB3E-4810-B6F2-64627BCCA384}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-47A1-9B2C-1234567890AB}|MvcApp\\MvcApp.csproj|c:\\users\\neo\\documents\\testes\\mvc-app\\mvcapp\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-47A1-9B2C-1234567890AB}|MvcApp\\MvcApp.csproj|solutionrelative:mvcapp\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-47A1-9B2C-1234567890AB}|MvcApp\\MvcApp.csproj|C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\mvcapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-47A1-9B2C-1234567890AB}|MvcApp\\MvcApp.csproj|solutionrelative:mvcapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-47A1-9B2C-1234567890AB}|MvcApp\\MvcApp.csproj|C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\mvcapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-47A1-9B2C-1234567890AB}|MvcApp\\MvcApp.csproj|solutionrelative:mvcapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -39,6 +51,45 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Global.asax",
+              "DocumentMoniker": "C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\MvcApp\\Global.asax",
+              "RelativeDocumentMoniker": "MvcApp\\Global.asax",
+              "ToolTip": "C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\MvcApp\\Global.asax",
+              "RelativeToolTip": "MvcApp\\Global.asax",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000179|",
+              "WhenOpened": "2025-12-11T13:44:36.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\MvcApp\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "MvcApp\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\MvcApp\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "MvcApp\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T13:29:31.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\MvcApp\\Web.config",
+              "RelativeDocumentMoniker": "MvcApp\\Web.config",
+              "ToolTip": "C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\MvcApp\\Web.config",
+              "RelativeToolTip": "MvcApp\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-11T13:29:18.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Neo\\Documents\\Testes\\mvc-app\\MvcApp\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "MvcApp\\Controllers\\HomeController.cs",
@@ -46,8 +97,7 @@
               "RelativeToolTip": "MvcApp\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-11T13:20:30.088Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-11T13:20:30.088Z"
             }
           ]
         }

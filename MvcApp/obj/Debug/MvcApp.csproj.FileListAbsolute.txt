@@ -1,2 +1,0 @@
-C:\Users\Neo\Documents\Testes\mvc-app\MvcApp\obj\Debug\MvcApp.csproj.AssemblyReference.cache
-C:\Users\Neo\Documents\Testes\mvc-app\MvcApp\obj\Debug\MvcApp.csproj.CoreCompileInputs.cache
